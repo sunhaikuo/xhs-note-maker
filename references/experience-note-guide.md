@@ -1,90 +1,90 @@
-# Experience Note Guide
+# 经验型图文笔记指南
 
-Use this reference when turning app/product screenshots and draft copy into Xiaohongshu image notes.
+将 App/产品截图和草稿文案整理成小红书图文笔记时，使用这份参考。
 
-## Page Strategy
+## 页面策略
 
-Default page sequence:
+默认页面顺序：
 
-1. **Cover**
-   - Goal: make the reader stop.
-   - Formula: "specific pain or suspense" + "specific result".
-   - Examples: "第一次 App Store 提审，等了5天才过", "别急着撤回，等待审核可能正在核验", "上架前这3件事先做好".
-   - Visual: one proof screenshot, one real icon or status cue, and 1-2 fact cards.
+1. **封面**
+   - 目标：让读者停下来。
+   - 公式：“具体痛点或悬念” + “具体结果”。
+   - 示例：“第一次 App Store 提审，等了5天才过”“别急着撤回，等待审核可能正在核验”“上架前这3件事先做好”。
+   - 视觉：一张证据截图、一个真实图标或状态提示，再加 1-2 个事实卡片。
 
-2. **Experience / Step pages**
-   - Goal: explain what happened and what to do.
-   - Use one page for one cluster:
-     - timeline/process
-     - before/after result
-     - checklist or preparation items
-     - mistake/pitfall and fix
-   - Keep page titles specific. Avoid generic titles like "经验分享".
+2. **经验页 / 步骤页**
+   - 目标：说明发生了什么，以及应该怎么做。
+   - 每一页只讲一个信息组：
+     - 时间线或流程
+     - 前后对比结果
+     - 检查清单或准备事项
+     - 错误、踩坑点和修复方法
+   - 页面标题要具体，避免“经验分享”这类泛泛标题。
 
-3. **Final page**
-   - Goal: make the post save-worthy.
-   - Choose one ending:
+3. **结尾页**
+   - 目标：让笔记值得收藏。
+   - 选择一种结尾方式：
      - "我的结论"
      - "踩坑指南"
      - "上架前检查清单"
      - "收藏备用"
-   - Restate the highest-value action and avoid adding new unrelated evidence.
+   - 重申最有价值的行动建议，不要加入新的无关证据。
 
-## Visual Rules
+## 视觉规则
 
-- Canvas: `1242x1660` px, vertical 3:4.
-- Safe margin: 86 px left/right, 88 px top, 76 px bottom.
-- Use large Chinese headlines. Cover title may use 82-128 px text; inner page titles 58-76 px.
-- Prefer calm off-white / pale green / pale blue backgrounds with dark text, blue/green emphasis, and white cards.
-- Use cards for repeated items only. Do not nest cards inside cards.
-- Use arrows, numbered chips, status dots, and real screenshots to explain sequence.
-- Keep each page scannable in 2 seconds.
+- 画布：`1242x1660` px，3:4 竖版。
+- 安全边距：左右 86 px，顶部 88 px，底部 76 px。
+- 使用较大的中文标题。封面标题可用 82-128 px，内页标题可用 58-76 px。
+- 优先使用克制的米白、浅绿或浅蓝背景，搭配深色文字、蓝/绿重点色和白色卡片。
+- 卡片只用于重复信息项，不要把卡片嵌套在卡片里。
+- 用箭头、数字标签、状态点和真实截图来解释顺序。
+- 每页都要能在 2 秒内扫读完重点。
 
-## Screenshot Cropping
+## 截图裁剪
 
-Select the most important crop manually after visual inspection.
+先肉眼检查截图，再手动选择最重要的裁剪区域。
 
-Strong evidence includes:
+强证据包括：
 
-- status history rows
-- approval/pass/fail notifications
-- error messages or rejection reasons
-- before/after UI states
-- settings that unlock the result
-- analytics numbers or timestamps
+- 状态历史行
+- 审核通过/失败/处理中的通知
+- 错误信息或拒审原因
+- 前后对比的 UI 状态
+- 影响结果的关键设置
+- 数据指标、时间戳或统计数字
 
-Weak evidence includes:
+弱证据包括：
 
-- full long screenshots with tiny text
-- decorative lock screens without the relevant notification
-- app screens that do not support the claim
-- repeated screenshots that prove the same point twice
+- 字很小的完整长截图
+- 没有关键信息的装饰性锁屏
+- 无法支撑结论的 App 界面
+- 重复证明同一观点的截图
 
-For long mobile screenshots, crop the relevant vertical band and place it in a rounded rectangle. For credibility, retain enough context around the evidence so the reader can tell it is a real app/system UI.
+对于手机长截图，裁出相关的纵向区域，并放在圆角容器里。为了增强可信度，要保留足够的上下文，让读者能看出这是一个真实 App 或系统界面。
 
-## Real Icon Requirement
+## 真实图标要求
 
-Treat platform and app icons as factual assets.
+平台图标和 App 图标都属于事实性素材。
 
-Allowed:
+允许：
 
-- crop the icon from a provided screenshot
-- extract the icon from the app bundle or asset catalog
-- use official platform assets when licensing and context allow
-- use verified public assets with source awareness
+- 从用户提供的截图中裁剪图标
+- 从 App 包或资源目录中提取图标
+- 在授权和使用场景允许时使用官方平台资源
+- 使用经过核验、来源明确的公开资源
 
-Forbidden:
+禁止：
 
-- drawing a fake App Store icon from memory
-- using a "similar enough" generated app icon
-- replacing a real brand mark with a random icon
-- inventing the user's app icon when no source exists
+- 凭记忆画一个假的 App Store 图标
+- 使用“看起来差不多”的生成式 App 图标
+- 用随机图标替代真实品牌标识
+- 在没有来源时虚构用户的 App 图标
 
-When no verified icon is available, use a text badge or omit the icon.
+没有可核验图标时，使用文字标签，或直接省略图标。
 
-## Copy Pattern
+## 文案结构
 
-Caption structure:
+`caption.md` 结构：
 
 ```markdown
 # 小红书图文笔记文案
@@ -104,16 +104,16 @@ Caption structure:
 #[话题1] #[话题2] ...
 ```
 
-Tone:
+语气：
 
-- Use first-person experience when source material supports it.
-- Be concrete with dates, numbers, statuses, and outcomes.
-- Avoid exaggerated claims that screenshots do not prove.
-- Prefer "我的经验是..." over broad universal claims.
+- 当素材支持时，优先使用第一人称经验分享。
+- 日期、数字、状态和结果要具体。
+- 避免写截图无法证明的夸张结论。
+- 优先写“我的经验是……”，少写过度绝对的普遍结论。
 
-## JSON Spec Hints
+## JSON 规格提示
 
-Use `headline` as a list so words can have different colors:
+将 `headline` 写成列表，可以让不同词语使用不同颜色：
 
 ```json
 "headline": [
@@ -123,7 +123,7 @@ Use `headline` as a list so words can have different colors:
 ]
 ```
 
-Use normalized `crop` values for screenshots: `[left, top, width, height]`, each from 0 to 1.
+截图的 `crop` 使用归一化数值：`[left, top, width, height]`，每个值都在 0 到 1 之间。
 
 ```json
 {

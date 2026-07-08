@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render Xiaohongshu 3:4 experience-note pages from a JSON spec."""
+"""根据 JSON 规格渲染小红书 3:4 经验型图文页面。"""
 
 from __future__ import annotations
 
@@ -304,8 +304,8 @@ def render_page(page: dict, base_dir: Path, output_dir: Path, canvas_size: tuple
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("spec", type=Path, help="JSON render spec")
-    parser.add_argument("--output", type=Path, default=None, help="Output directory")
+    parser.add_argument("spec", type=Path, help="JSON 渲染规格")
+    parser.add_argument("--output", type=Path, default=None, help="输出目录")
     args = parser.parse_args()
 
     spec_path = args.spec.resolve()

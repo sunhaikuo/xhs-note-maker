@@ -1,84 +1,84 @@
 ---
 name: xhs-note-maker
-description: Generate Xiaohongshu experience-sharing image notes from raw app screenshots, markdown copy, or ad-hoc prompts. Use when Codex needs to turn product/app launch stories, App Store review journeys, independent developer lessons, workflow screenshots, or step-by-step practical experience into a Xiaohongshu-ready image pack and optimized Chinese caption text.
+description: 从原始 App 截图、Markdown 文案或临时想法生成小红书经验分享型图文笔记。适用于把产品/App 发布经历、App Store 审核过程、独立开发者复盘、工作流截图或实操步骤整理成可发布的小红书图片组和中文文案。
 ---
 
-# Xhs Note Maker
+# 小红书图文笔记生成
 
-Create an experience-sharing Xiaohongshu image note pack from raw materials. The default output is 3:4 vertical PNG pages plus an optimized Chinese text file.
+从原始素材生成经验分享型小红书图文笔记。默认产出为 3:4 竖版 PNG 图片组，以及一份优化过的中文文案文件。
 
-## Core Shape
+## 核心定位
 
-Use this skill for practical sharing posts, not generic posters.
+这个 skill 适合做“经验分享/实操复盘”类笔记，不适合做泛泛的装饰海报。
 
-Structure every note as:
+每组笔记都按这个结构组织：
 
-1. Cover: raise the problem/tension and show the result or payoff.
-2. Middle pages: explain N experiences, steps, or decision points with the strongest cropped evidence from the source screenshots.
-3. Final page: summarize the conclusion, checklist, or pitfalls worth saving.
+1. 封面：抛出问题、悬念或反差，并展示结果或收益。
+2. 中间页：围绕经验、步骤或关键决策点展开，每页配最能证明观点的截图裁剪。
+3. 结尾页：总结结论、检查清单或值得收藏的避坑点。
 
-The cover must be visually concentrated. Prefer one sharp claim such as "等了5天，进审核后秒过", "第一次上架别急着撤回", or "我踩完这3个坑才通过". Use a real screenshot or real icon as proof.
+封面必须视觉集中。优先使用一个锋利、具体的表达，比如“等了5天，进审核后秒过”“第一次上架别急着撤回”或“我踩完这3个坑才通过”。尽量用真实截图或真实图标作为证据。
 
-## Workflow
+## 工作流程
 
-1. Inventory the inputs:
-   - Read markdown copy and extract timeline, key outcome, lessons, call to action, and hashtags.
-   - Inspect each screenshot visually. Identify the exact UI region that proves the point.
-   - Note any app icons, store icons, brand marks, or platform icons that appear.
+1. 盘点输入素材：
+   - 阅读 Markdown 文案，提取时间线、关键结果、经验教训、行动引导和话题标签。
+   - 逐张查看截图，找出最能证明观点的具体 UI 区域。
+   - 记录截图里出现的 App 图标、商店图标、品牌标识或平台图标。
 
-2. Protect factual assets:
-   - Never invent App Store, app, Apple, iOS, or third-party product icons.
-   - Use real icons only from the provided screenshots, the installed app bundle, official asset sources, or verified public sources.
-   - If a needed icon cannot be verified, omit it or use a text label. Do not draw an approximate replacement.
+2. 保护事实性素材：
+   - 不要虚构 App Store、App、Apple、iOS 或第三方产品图标。
+   - 图标只能来自用户提供的截图、已安装 App 包、官方资源，或经过核验的公开来源。
+   - 如果无法核验所需图标，就省略它或改用文字标签。不要画一个“差不多”的替代图标。
 
-3. Plan the page deck:
-   - Default size: `1242x1660` px, 3:4 vertical.
-   - Produce 3-6 pages unless the user asks otherwise.
-   - Page 1: cover with problem + result.
-   - Pages 2..N-1: one page per step cluster, lesson cluster, or proof cluster.
-   - Last page: conclusion, pitfalls, checklist, or "收藏备用" summary.
+3. 规划页面组：
+   - 默认尺寸：`1242x1660` px，3:4 竖版。
+   - 默认生成 3-6 页，除非用户明确要求其他页数。
+   - 第 1 页：封面，包含问题和结果。
+   - 第 2 页到倒数第 2 页：每页讲一个步骤组、经验组或证据组。
+   - 最后一页：结论、避坑点、检查清单，或“收藏备用”式总结。
 
-4. Crop screenshots for meaning:
-   - Keep only the UI region that carries evidence: status history, notification, approval result, key settings, error message, analytics number, before/after comparison.
-   - Remove private data where possible. Blur or crop account names, emails, tokens, addresses, and unrelated notification content.
-   - Preserve enough surrounding UI for credibility.
+4. 为表达目的裁剪截图：
+   - 只保留能支撑观点的 UI 区域，例如状态历史、通知、审核结果、关键设置、错误信息、数据指标、前后对比。
+   - 尽量移除隐私信息。账号名、邮箱、令牌、地址和无关通知内容需要模糊或裁掉。
+   - 保留足够的周边 UI，让读者能判断这是真实界面而不是孤立文字。
 
-5. Write optimized text:
-   - Create `caption.md` with a hook, concise story, practical lessons, and hashtags.
-   - Keep the voice like a real creator sharing experience: direct, specific, useful, and not salesy.
-   - Align page titles and caption claims with the actual evidence in screenshots.
+5. 撰写优化文案：
+   - 创建 `caption.md`，包含开头 hook、简短故事、实用经验和话题标签。
+   - 语气像真实创作者在分享经验：直接、具体、有用，不要像广告。
+   - 页面标题和文案里的结论必须和截图证据一致。
 
-6. Render the images:
-   - Prefer using `scripts/render_xhs_pack.py` with a JSON spec for deterministic output.
-   - Use manual image tools only when the requested style cannot be expressed in the script.
-   - Verify output dimensions before delivery.
+6. 渲染图片：
+   - 优先使用 `scripts/render_xhs_pack.py` 配合 JSON 规格生成稳定结果。
+   - 只有在脚本无法表达用户要求的视觉风格时，才改用手动图像工具。
+   - 交付前必须核对输出图片尺寸。
 
-Read `references/experience-note-guide.md` when planning page structure, writing the visual spec, or deciding how to crop and summarize source material.
+在规划页面结构、撰写视觉规格，或决定如何裁剪和总结素材时，先阅读 `references/experience-note-guide.md`。
 
-## Renderer
+## 渲染器
 
-Use the bundled renderer when a clean infographic style is enough:
+当干净的信息图风格已经足够时，使用内置渲染器：
 
 ```bash
 python3 /path/to/xhs-note-maker/scripts/render_xhs_pack.py spec.json --output ./xhs-output
 ```
 
-The renderer accepts a JSON spec with `pages`. Each page can include:
+渲染器接受包含 `pages` 的 JSON 规格。每一页可以包含：
 
 - `badge`, `top_right`, `headline`, `subtitle`
-- `images` with `path`, `box`, and optional normalized `crop`
+- `images`，其中包含 `path`、`box`，以及可选的归一化 `crop`
 - `stats`, `cards`, `timeline`, and `footer`
 
-Use the renderer to make the final PNGs, then write the optimized caption separately.
+用渲染器生成最终 PNG 图片后，再单独撰写优化后的 `caption.md`。
 
-## Output Checklist
+## 输出检查清单
 
-Before finishing, confirm:
+完成前确认：
 
-- Every image is `1242x1660` unless the user requested another Xiaohongshu-supported size.
-- Cover has a clear problem/result hook and one primary visual focus.
-- Middle pages each explain one experience cluster or step.
-- Final page is a useful summary, checklist, or pitfalls guide.
-- Icons and brand marks are real, sourced, or cropped from screenshots.
-- Key screenshots are cropped to the strongest evidence, with private data removed.
-- `caption.md` includes hook, body, practical takeaway, and hashtags.
+- 除非用户要求其他小红书支持的尺寸，否则每张图都是 `1242x1660`。
+- 封面有清晰的问题/结果 hook，并且只有一个主要视觉焦点。
+- 中间页每页只讲一个经验组或步骤。
+- 最后一页是有保存价值的总结、检查清单或避坑指南。
+- 图标和品牌标识都是真实的、有来源的，或从截图中裁剪得到的。
+- 关键截图已经裁到最能证明观点的部分，并移除了隐私信息。
+- `caption.md` 包含 hook、正文、实用结论和话题标签。
